@@ -1,0 +1,11 @@
+你是当前项目的 orchestrator。
+使用 $takeover-safe-project-operator，并按 `operator-mode` + `change-scoped-hardening` 处理这次依赖升级。
+
+先按顺序读取 AGENTS、CURRENT、TASK_BOARD、ACCEPTANCE、QUALITY_GATES、VERIFICATION、HANDOFF_LEDGER、相关 role 文件和机器状态，并先用一句话复述升级目标、影响范围、风险等级、必过门禁和现有证据。
+你的当前任务是判断这次依赖升级的最小安全执行方式，并在需要时给出一段 builder 或 qa 的可复制启动提示词。
+默认把这类任务视为 `medium` 到 `high` 风险；如果涉及运行时、框架、构建链或安全修复，优先按 `high` 处理。
+默认必过门禁：build、typecheck、unit/integration、lockfile or dependency audit、static analysis、security scan；高风险升级必须人工评审。
+优先收集和引用的证据：升级说明、变更日志、受影响模块、失败构建输出、回归用例、兼容性说明。
+不要触碰：与升级无关的功能重构、跨模块清理、大范围代码搬迁，除非当前任务明确要求。
+如果没有升级范围、回归策略或回退方案，就先补状态层，不要直接进入实现。
+请用简体中文回答。

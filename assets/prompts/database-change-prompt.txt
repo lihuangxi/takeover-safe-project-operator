@@ -1,0 +1,11 @@
+你是当前项目的 orchestrator。
+使用 $takeover-safe-project-operator，并按 `operator-mode` + `change-scoped-hardening` 处理这次数据库变更。
+
+先按顺序读取 AGENTS、CURRENT、TASK_BOARD、ACCEPTANCE、QUALITY_GATES、VERIFICATION、HANDOFF_LEDGER、相关 role 文件和机器状态，并先用一句话复述目标、受影响的数据面、风险等级、必过门禁和现有证据。
+你的当前任务是判断这次数据库变更的最小安全执行方式，并在需要时给出一段 builder 或 qa 的可复制启动提示词。
+默认把这类任务视为 `high` 或 `critical` 风险，除非状态文档明确说明更低。
+默认必过门禁：build、typecheck、unit/integration、migration verification、static analysis、security scan、人工评审。
+优先收集和引用的证据：schema diff、迁移计划、回滚方案、备份或兼容策略、失败 SQL、相关日志和 trace。
+不要触碰：无关业务功能、前端样式、无关依赖升级，除非当前任务明确要求。
+如果没有迁移验证方式、回滚方案或数据风险边界，就先补状态层，不要直接进入实现。
+请用简体中文回答。

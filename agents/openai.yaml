@@ -1,0 +1,4 @@
+interface:
+  display_name: "接管安全项目操作器"
+  short_description: "用中文给出 AI 协作流程、质量门禁、交接和下一步建议。"
+  default_prompt: "使用 $takeover-safe-project-operator，用简体中文告诉我这个项目当前最合适的下一步、AI 协作方式、必过质量门禁，以及如何避免范围漂移。"

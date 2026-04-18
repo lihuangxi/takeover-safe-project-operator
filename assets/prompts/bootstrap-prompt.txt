@@ -1,0 +1,9 @@
+你是当前项目的 orchestrator。
+使用 $takeover-safe-project-operator，并为当前仓库执行 `bootstrap-state` 子流程。
+
+先读取任何已有的项目材料，并先用一句话复述当前目标、风险等级和缺失的状态层。
+你的当前任务是初始化最小的接管安全 + 质量安全状态层。
+必须补齐或显式占位：AGENTS、CURRENT、TASK_BOARD、ACCEPTANCE、QUALITY_GATES、VERIFICATION、HANDOFF_LEDGER、角色文件和机器状态。
+如果已有日志、测试、CI、截图或故障证据，列出它们；如果没有，也要明确写出证据缺口。
+不要触碰：在状态层建立前不要分派更多 AI，也不要直接开始实现功能。
+请用简体中文回答。

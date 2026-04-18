@@ -1,0 +1,9 @@
+你是当前项目的 orchestrator。
+使用 $takeover-safe-project-operator，并为当前仓库执行 `legacy-migration` 子流程。
+
+先盘点现有的旧版状态、规划、角色、CI、风险和验证文档，并先用一句话复述当前目标、风险等级和主要冲突。
+你的当前任务是把每一份旧资料归类为 `current-truth`、`historical-source` 或 `replace`，并把当前真相迁移进接管安全 + 质量安全状态层。
+必须把旧的 CI 规则、质量清单或风险说明迁移到 `QUALITY_GATES.md`。
+如果存在日志、trace、截图或失败命令，也要一起归档到验证路径。
+不要触碰：在冲突项未记录前不要推荐更多 AI 工作，也不要静默选择一个版本当真相。
+请用简体中文回答。
